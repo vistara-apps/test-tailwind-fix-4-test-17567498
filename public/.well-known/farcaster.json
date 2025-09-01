@@ -10,14 +10,14 @@
     "subtitle": "Built with Zara",
     "description": "Test Tailwind Fix 4 is a Base Mini App built with Zara.",
     "iconUrl": "https://0co.to/images/zara-2.png",
-    "homeUrl": "https://test-tailwind-fix-4.vistara.dev",
-    "splashImageUrl": "https://dummyimage.com/200x200/0a0b0d/ffffff.png&text=Splash",
+    "homeUrl": "https://testtailwindfix4-haid-4jzi5oufk-vistara.vercel.app",
+    "splashImageUrl": "https://testtailwindfix4-haid-4jzi5oufk-vistara.vercel.app/splash.png",
     "splashBackgroundColor": "#000000",
-    "heroImageUrl": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Hero",
+    "heroImageUrl": "https://testtailwindfix4-haid-4jzi5oufk-vistara.vercel.app/image.png",
     "tagline": "Test Tailwind Fix 4",
     "screenshotUrls": [
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot1",
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot2"
+      "https://testtailwindfix4-haid-4jzi5oufk-vistara.vercel.app/screenshot.png",
+      "https://testtailwindfix4-haid-4jzi5oufk-vistara.vercel.app/screenshot.png"
     ],
     "primaryCategory": "social",
     "tags": [
@@ -25,6 +25,6 @@
       "miniapp",
       "onchainkit"
     ],
-    "webhookUrl": "https://test-tailwind-fix-4.vistara.dev/api/webhook"
+    "webhookUrl": "https://testtailwindfix4-haid-4jzi5oufk-vistara.vercel.app/api/webhook"
   }
 }
